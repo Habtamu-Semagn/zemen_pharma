@@ -1,8 +1,8 @@
 import React from "react";
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import Image from "next/image";
 import planIcon from "@/public/plan.png";
-import { Button } from "./ui/button";
+import { Button } from "../ui/button";
 const FreePlanCard = () => {
   return (
     <Card className="max-w-md mx-auto bg-white shadow-lg rounded-lg p-6 border border-gray-300">

@@ -1,7 +1,7 @@
 import React from "react";
 import securityIcon from "@/public/shield.png";
 import { motion } from "framer-motion";
-import { Card, CardContent, CardHeader, CardTitle } from "./ui/card";
+import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import Image from "next/image";
 function SecurityFeatures() {
   return (
